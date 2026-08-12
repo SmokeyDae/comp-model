@@ -1,0 +1,13 @@
+{
+  "name": "comp-model",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sales compensation calculator for AE and BDR/SDR plans",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
